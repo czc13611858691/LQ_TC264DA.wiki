@@ -1,1 +1,0 @@
-[英飞凌TriCore微控制器](https://www.infineon.com/cms/cn/product/microcontroller/32-bit-tricore-microcontroller/)
